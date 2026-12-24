@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:46:02.960702+00:00",
+  "updated": "2026-12-24T19:30:42.655553+00:00",
   "sectors": [
     {
       "name": "Technology",
@@ -7,72 +7,72 @@
         {
           "symbol": "AAPL",
           "name": "AAPL",
-          "price": 342.43,
-          "changePercent": 0.26,
-          "marketCap": 24.38
+          "price": 345.67,
+          "changePercent": 0.95,
+          "marketCap": 12.88
         },
         {
           "symbol": "MSFT",
           "name": "MSFT",
-          "price": 460.21,
-          "changePercent": 0.28,
-          "marketCap": 12.45
+          "price": 466.63,
+          "changePercent": 1.4,
+          "marketCap": 7.22
         },
         {
           "symbol": "NVDA",
           "name": "NVDA",
-          "price": 140.81,
-          "changePercent": 4.36,
-          "marketCap": 198.29
+          "price": 141.83,
+          "changePercent": 0.72,
+          "marketCap": 115.04
         },
         {
           "symbol": "AVGO",
           "name": "AVGO",
-          "price": 399.65,
-          "changePercent": 2.75,
-          "marketCap": 18.11
+          "price": 398.38,
+          "changePercent": -0.32,
+          "marketCap": 9.7
         },
         {
           "symbol": "ORCL",
           "name": "ORCL",
-          "price": 117.82,
-          "changePercent": -0.2,
-          "marketCap": 12.51
+          "price": 120.04,
+          "changePercent": 1.88,
+          "marketCap": 8.72
         },
         {
           "symbol": "CRM",
           "name": "CRM",
-          "price": 153.8,
-          "changePercent": -0.58,
-          "marketCap": 6.89
+          "price": 156.67,
+          "changePercent": 1.87,
+          "marketCap": 3.71
         },
         {
           "symbol": "ADBE",
           "name": "ADBE",
-          "price": 205.06,
-          "changePercent": -0.4,
-          "marketCap": 3.21
+          "price": 209.3,
+          "changePercent": 2.07,
+          "marketCap": 2.13
         },
         {
           "symbol": "AMD",
           "name": "AMD",
-          "price": 487.62,
-          "changePercent": 2.52,
-          "marketCap": 15.69
+          "price": 481.1,
+          "changePercent": -1.34,
+          "marketCap": 9.05
         },
         {
           "symbol": "CSCO",
           "name": "CSCO",
-          "price": 131.09,
-          "changePercent": 0.36,
-          "marketCap": 43.25
+          "price": 133.23,
+          "changePercent": 1.63,
+          "marketCap": 9.25
         },
         {
           "symbol": "IBM",
           "name": "IBM",
-          "price": 280.08,
-          "changePercent": -0.24,
-          "marketCap": 2.9
+          "price": 284.53,
+          "changePercent": 1.59,
+          "marketCap": 1.7
         }
       ]
     },
@@ -82,44 +82,44 @@
         {
           "symbol": "GOOGL",
           "name": "GOOGL",
-          "price": 289.42,
-          "changePercent": -0.17,
-          "marketCap": 19.76
+          "price": 292.91,
+          "changePercent": 1.21,
+          "marketCap": 13.17
         },
         {
           "symbol": "META",
           "name": "META",
-          "price": 730.22,
-          "changePercent": -0.25,
-          "marketCap": 8.1
+          "price": 736.89,
+          "changePercent": 0.91,
+          "marketCap": 5.36
         },
         {
           "symbol": "NFLX",
           "name": "NFLX",
-          "price": 64.75,
-          "changePercent": 2.45,
-          "marketCap": 35.08
+          "price": 65.59,
+          "changePercent": 1.3,
+          "marketCap": 18.33
         },
         {
           "symbol": "TMUS",
           "name": "TMUS",
-          "price": 169.48,
-          "changePercent": 0.25,
-          "marketCap": 2.48
+          "price": 172.89,
+          "changePercent": 2.01,
+          "marketCap": 1.67
         },
         {
           "symbol": "DIS",
           "name": "DIS",
-          "price": 134.94,
-          "changePercent": 2.11,
-          "marketCap": 11.01
+          "price": 136.27,
+          "changePercent": 0.99,
+          "marketCap": 2.7
         },
         {
           "symbol": "CMCSA",
           "name": "CMCSA",
-          "price": 27.1,
-          "changePercent": 0.63,
-          "marketCap": 19.8
+          "price": 27.36,
+          "changePercent": 0.96,
+          "marketCap": 9.35
         }
       ]
     },
@@ -129,58 +129,58 @@
         {
           "symbol": "AMZN",
           "name": "AMZN",
-          "price": 273.24,
-          "changePercent": 0.15,
-          "marketCap": 22.81
+          "price": 274.21,
+          "changePercent": 0.35,
+          "marketCap": 13.89
         },
         {
           "symbol": "TSLA",
           "name": "TSLA",
-          "price": 394.02,
-          "changePercent": 0.47,
-          "marketCap": 20.82
+          "price": 393.52,
+          "changePercent": -0.13,
+          "marketCap": 13.66
         },
         {
           "symbol": "HD",
           "name": "HD",
-          "price": 331.41,
-          "changePercent": 0.29,
-          "marketCap": 2.34
+          "price": 332.4,
+          "changePercent": 0.3,
+          "marketCap": 0.87
         },
         {
           "symbol": "MCD",
           "name": "MCD",
-          "price": 284.84,
-          "changePercent": 0.33,
-          "marketCap": 2.4
+          "price": 287.03,
+          "changePercent": 0.77,
+          "marketCap": 1.13
         },
         {
           "symbol": "NKE",
           "name": "NKE",
-          "price": 33.01,
-          "changePercent": 1.2,
-          "marketCap": 16.98
+          "price": 33.29,
+          "changePercent": 0.85,
+          "marketCap": 8.46
         },
         {
           "symbol": "SBUX",
           "name": "SBUX",
-          "price": 105.4,
-          "changePercent": 0.65,
-          "marketCap": 3.61
+          "price": 106.66,
+          "changePercent": 1.2,
+          "marketCap": 2.17
         },
         {
           "symbol": "LOW",
           "name": "LOW",
-          "price": 218.14,
-          "changePercent": 0.69,
-          "marketCap": 1.52
+          "price": 219.4,
+          "changePercent": 0.58,
+          "marketCap": 0.74
         },
         {
           "symbol": "TJX",
           "name": "TJX",
-          "price": 138.94,
-          "changePercent": 1.04,
-          "marketCap": 3.66
+          "price": 139.58,
+          "changePercent": 0.46,
+          "marketCap": 1.75
         }
       ]
     },
@@ -190,58 +190,58 @@
         {
           "symbol": "BRK-B",
           "name": "BRK-B",
-          "price": 585.42,
-          "changePercent": 0.21,
-          "marketCap": 3.19
+          "price": 587.84,
+          "changePercent": 0.41,
+          "marketCap": 1.23
         },
         {
           "symbol": "JPM",
           "name": "JPM",
-          "price": 308.99,
-          "changePercent": 0.48,
-          "marketCap": 7.22
+          "price": 311.5,
+          "changePercent": 0.81,
+          "marketCap": 2.1
         },
         {
           "symbol": "V",
           "name": "V",
-          "price": 440.76,
-          "changePercent": 0.46,
-          "marketCap": 3.8
+          "price": 447.41,
+          "changePercent": 1.51,
+          "marketCap": 1.98
         },
         {
           "symbol": "MA",
           "name": "MA",
-          "price": 673.37,
-          "changePercent": 0.52,
-          "marketCap": 1.44
+          "price": 685.49,
+          "changePercent": 1.8,
+          "marketCap": 0.96
         },
         {
           "symbol": "BAC",
           "name": "BAC",
-          "price": 46.89,
-          "changePercent": 0.77,
-          "marketCap": 19.83
+          "price": 47.45,
+          "changePercent": 1.19,
+          "marketCap": 13.35
         },
         {
           "symbol": "WFC",
           "name": "WFC",
-          "price": 79.41,
-          "changePercent": 1.42,
-          "marketCap": 12.59
+          "price": 79.84,
+          "changePercent": 0.54,
+          "marketCap": 3.52
         },
         {
           "symbol": "GS",
           "name": "GS",
-          "price": 815.61,
-          "changePercent": 0.51,
-          "marketCap": 1.11
+          "price": 819.19,
+          "changePercent": 0.44,
+          "marketCap": 0.51
         },
         {
           "symbol": "MS",
           "name": "MS",
-          "price": 167.72,
-          "changePercent": 0.26,
-          "marketCap": 3.41
+          "price": 168.66,
+          "changePercent": 0.56,
+          "marketCap": 1.44
         }
       ]
     },
@@ -251,51 +251,51 @@
         {
           "symbol": "LLY",
           "name": "LLY",
-          "price": 1329.23,
-          "changePercent": 0.57,
-          "marketCap": 1.79
+          "price": 1349.81,
+          "changePercent": 1.55,
+          "marketCap": 0.88
         },
         {
           "symbol": "UNH",
           "name": "UNH",
-          "price": 346.31,
-          "changePercent": 0.64,
-          "marketCap": 3.45
+          "price": 350.35,
+          "changePercent": 1.17,
+          "marketCap": 2.03
         },
         {
           "symbol": "JNJ",
           "name": "JNJ",
-          "price": 256.17,
-          "changePercent": 0.69,
-          "marketCap": 4.67
+          "price": 257.76,
+          "changePercent": 0.62,
+          "marketCap": 1.47
         },
         {
           "symbol": "ABBV",
           "name": "ABBV",
-          "price": 290.74,
-          "changePercent": 0.89,
-          "marketCap": 3.65
+          "price": 292.62,
+          "changePercent": 0.65,
+          "marketCap": 1.13
         },
         {
           "symbol": "MRK",
           "name": "MRK",
-          "price": 137.88,
-          "changePercent": 1.24,
-          "marketCap": 9.37
+          "price": 138.86,
+          "changePercent": 0.71,
+          "marketCap": 2.06
         },
         {
           "symbol": "PFE",
           "name": "PFE",
-          "price": 26.45,
-          "changePercent": 0.69,
-          "marketCap": 35.46
+          "price": 26.71,
+          "changePercent": 0.98,
+          "marketCap": 12.12
         },
         {
           "symbol": "TMO",
           "name": "TMO",
-          "price": 719.78,
-          "changePercent": 0.24,
-          "marketCap": 1.02
+          "price": 728.27,
+          "changePercent": 1.18,
+          "marketCap": 0.41
         }
       ]
     },
@@ -305,30 +305,30 @@
         {
           "symbol": "XOM",
           "name": "XOM",
-          "price": 159.18,
-          "changePercent": 0.32,
-          "marketCap": 8.81
+          "price": 160.16,
+          "changePercent": 0.62,
+          "marketCap": 4.84
         },
         {
           "symbol": "CVX",
           "name": "CVX",
-          "price": 208.5,
-          "changePercent": 0.1,
-          "marketCap": 4.75
+          "price": 209.73,
+          "changePercent": 0.59,
+          "marketCap": 2.1
         },
         {
           "symbol": "COP",
           "name": "COP",
-          "price": 135.37,
-          "changePercent": 0.1,
-          "marketCap": 3.9
+          "price": 136.24,
+          "changePercent": 0.64,
+          "marketCap": 2.17
         },
         {
           "symbol": "SLB",
           "name": "SLB",
-          "price": 46.38,
-          "changePercent": 0.24,
-          "marketCap": 8.67
+          "price": 47.03,
+          "changePercent": 1.4,
+          "marketCap": 3.05
         }
       ]
     },
@@ -338,44 +338,44 @@
         {
           "symbol": "GE",
           "name": "GE",
-          "price": 356.07,
-          "changePercent": 2.35,
-          "marketCap": 2.9
+          "price": 360.12,
+          "changePercent": 1.14,
+          "marketCap": 1.62
         },
         {
           "symbol": "CAT",
           "name": "CAT",
-          "price": 586.4,
-          "changePercent": 2.1,
-          "marketCap": 1.98
+          "price": 588.78,
+          "changePercent": 0.41,
+          "marketCap": 0.77
         },
         {
           "symbol": "BA",
           "name": "BA",
-          "price": 161.19,
-          "changePercent": 0.11,
-          "marketCap": 4.65
+          "price": 162.22,
+          "changePercent": 0.64,
+          "marketCap": 2.73
         },
         {
           "symbol": "HON",
           "name": "HON",
-          "price": 231.82,
-          "changePercent": 1.18,
-          "marketCap": 1.58
+          "price": 234.48,
+          "changePercent": 1.15,
+          "marketCap": 0.77
         },
         {
           "symbol": "UPS",
           "name": "UPS",
-          "price": 113.98,
-          "changePercent": 0.7,
-          "marketCap": 2.83
+          "price": 115.13,
+          "changePercent": 1.01,
+          "marketCap": 1.4
         },
         {
           "symbol": "RTX",
           "name": "RTX",
-          "price": 209.39,
-          "changePercent": 1.23,
-          "marketCap": 2.73
+          "price": 211.38,
+          "changePercent": 0.95,
+          "marketCap": 1.44
         }
       ]
     }

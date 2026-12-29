@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:21:39.007724+00:00",
+  "updated": "2026-12-29T14:57:19.871002+00:00",
   "sectors": [
     {
       "name": "Major",
@@ -7,16 +7,16 @@
         {
           "symbol": "BTC",
           "name": "BTC-USD",
-          "price": 48738.26,
-          "changePercent": -1.01,
-          "marketCap": 21008.66
+          "price": 48340.77,
+          "changePercent": -1.27,
+          "marketCap": 19069.8
         },
         {
           "symbol": "ETH",
           "name": "ETH-USD",
-          "price": 1563.18,
-          "changePercent": -0.91,
-          "marketCap": 7062.5
+          "price": 1550.75,
+          "changePercent": -1.41,
+          "marketCap": 6406.45
         }
       ]
     },
@@ -26,44 +26,44 @@
         {
           "symbol": "BNB",
           "name": "BNB-USD",
-          "price": 461.25,
-          "changePercent": -0.61,
-          "marketCap": 586.76
+          "price": 460.33,
+          "changePercent": -0.44,
+          "marketCap": 547.82
         },
         {
           "symbol": "XRP",
           "name": "XRP-USD",
-          "price": 0.77,
-          "changePercent": -2.44,
-          "marketCap": 1117.15
+          "price": 0.75,
+          "changePercent": -2.33,
+          "marketCap": 1013.54
         },
         {
           "symbol": "SOL",
           "name": "SOL-USD",
-          "price": 59.67,
-          "changePercent": -0.13,
-          "marketCap": 1452.37
+          "price": 59.75,
+          "changePercent": -0.44,
+          "marketCap": 1260.31
         },
         {
           "symbol": "TRX",
           "name": "TRX-USD",
-          "price": 0.28,
-          "changePercent": -0.6,
-          "marketCap": 217.39
+          "price": 0.29,
+          "changePercent": 0.77,
+          "marketCap": 198.27
         },
         {
           "symbol": "DOGE",
           "name": "DOGE-USD",
           "price": 0.05,
-          "changePercent": -1.72,
-          "marketCap": 357.34
+          "changePercent": -2.33,
+          "marketCap": 334.21
         },
         {
           "symbol": "ADA",
           "name": "ADA-USD",
           "price": 0.12,
-          "changePercent": -0.85,
-          "marketCap": 204.33
+          "changePercent": -0.21,
+          "marketCap": 247.5
         }
       ]
     },
@@ -73,72 +73,72 @@
         {
           "symbol": "LINK",
           "name": "LINK-USD",
-          "price": 7.5,
-          "changePercent": -2.62,
-          "marketCap": 112.65
+          "price": 7.54,
+          "changePercent": -0.39,
+          "marketCap": 125.74
         },
         {
           "symbol": "TON",
           "name": "TON-USD",
           "price": 0.0,
-          "changePercent": 0.02,
-          "marketCap": 0.0
+          "changePercent": -1.25,
+          "marketCap": 1.0
         },
         {
           "symbol": "BCH",
           "name": "BCH-USD",
-          "price": 182.21,
-          "changePercent": -1.72,
-          "marketCap": 85.57
+          "price": 181.37,
+          "changePercent": -1.11,
+          "marketCap": 93.18
         },
         {
           "symbol": "LTC",
           "name": "LTC-USD",
-          "price": 39.73,
-          "changePercent": -4.98,
-          "marketCap": 203.8
+          "price": 40.0,
+          "changePercent": 0.43,
+          "marketCap": 182.54
         },
         {
           "symbol": "AVAX",
           "name": "AVAX-USD",
-          "price": 5.59,
-          "changePercent": -2.04,
-          "marketCap": 95.93
+          "price": 5.58,
+          "changePercent": -0.97,
+          "marketCap": 78.46
         },
         {
           "symbol": "XLM",
           "name": "XLM-USD",
           "price": 0.11,
-          "changePercent": -2.05,
-          "marketCap": 88.23
+          "changePercent": -2.26,
+          "marketCap": 81.18
         },
         {
           "symbol": "HBAR",
           "name": "HBAR-USD",
           "price": 0.05,
-          "changePercent": -2.7,
-          "marketCap": 43.7
+          "changePercent": -0.48,
+          "marketCap": 43.83
         },
         {
           "symbol": "NEAR",
           "name": "NEAR-USD",
-          "price": 2.16,
-          "changePercent": -1.58,
-          "marketCap": 285.75
+          "price": 2.24,
+          "changePercent": 1.6,
+          "marketCap": 283.23
         },
         {
           "symbol": "ZEC",
           "name": "ZEC-USD",
-          "price": 811.06,
-          "changePercent": 2.01,
-          "marketCap": 545.74
+          "price": 842.65,
+          "changePercent": 3.33,
+          "marketCap": 592.59
         },
         {
           "symbol": "SHIB",
           "name": "SHIB-USD",
           "price": 0.0,
           "changePercent": 2.0,
-          "marketCap": 32.45
+          "marketCap": 30.73
         }
       ]
     }

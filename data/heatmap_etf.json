@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:57:16.641098+00:00",
+  "updated": "2026-12-29T20:46:56.336803+00:00",
   "sectors": [
     {
       "name": "Broad Market",
@@ -7,37 +7,37 @@
         {
           "symbol": "SPY",
           "name": "SPY",
-          "price": 738.21,
-          "changePercent": -0.05,
-          "marketCap": 2.48
+          "price": 736.06,
+          "changePercent": -0.34,
+          "marketCap": 24.26
         },
         {
           "symbol": "QQQ",
           "name": "QQQ",
-          "price": 678.26,
-          "changePercent": -0.06,
-          "marketCap": 2.95
+          "price": 674.48,
+          "changePercent": -0.62,
+          "marketCap": 18.84
         },
         {
           "symbol": "DIA",
           "name": "DIA",
-          "price": 504.76,
-          "changePercent": 0.13,
-          "marketCap": 0.26
+          "price": 503.9,
+          "changePercent": -0.03,
+          "marketCap": 1.09
         },
         {
           "symbol": "IWM",
           "name": "IWM",
-          "price": 267.07,
-          "changePercent": -0.05,
-          "marketCap": 1.71
+          "price": 266.31,
+          "changePercent": -0.34,
+          "marketCap": 10.58
         },
         {
           "symbol": "VTI",
           "name": "VTI",
-          "price": 363.79,
-          "changePercent": -0.05,
-          "marketCap": 0.45
+          "price": 362.65,
+          "changePercent": -0.37,
+          "marketCap": 3.44
         }
       ]
     },
@@ -47,44 +47,44 @@
         {
           "symbol": "XLK",
           "name": "XLK",
-          "price": 167.05,
-          "changePercent": -0.17,
-          "marketCap": 0.69
+          "price": 166.25,
+          "changePercent": -0.65,
+          "marketCap": 5.19
         },
         {
           "symbol": "XLF",
           "name": "XLF",
-          "price": 56.05,
-          "changePercent": 0.13,
-          "marketCap": 1.84
+          "price": 55.97,
+          "changePercent": -0.03,
+          "marketCap": 12.18
         },
         {
           "symbol": "XLE",
           "name": "XLE",
-          "price": 62.83,
-          "changePercent": 0.85,
-          "marketCap": 4.01
+          "price": 63.09,
+          "changePercent": 1.27,
+          "marketCap": 21.17
         },
         {
           "symbol": "XLV",
           "name": "XLV",
-          "price": 181.36,
-          "changePercent": 0.01,
-          "marketCap": 0.79
+          "price": 181.66,
+          "changePercent": 0.17,
+          "marketCap": 4.66
         },
         {
           "symbol": "XLY",
           "name": "XLY",
-          "price": 118.72,
-          "changePercent": 0.18,
-          "marketCap": 0.53
+          "price": 118.39,
+          "changePercent": -0.1,
+          "marketCap": 2.42
         },
         {
           "symbol": "XLI",
           "name": "XLI",
-          "price": 169.56,
-          "changePercent": -0.06,
-          "marketCap": 0.63
+          "price": 169.04,
+          "changePercent": -0.36,
+          "marketCap": 3.01
         }
       ]
     },
@@ -94,30 +94,30 @@
         {
           "symbol": "TLT",
           "name": "TLT",
-          "price": 79.39,
-          "changePercent": -0.36,
-          "marketCap": 4.97
+          "price": 79.38,
+          "changePercent": -0.37,
+          "marketCap": 20.0
         },
         {
           "symbol": "AGG",
           "name": "AGG",
-          "price": 95.23,
+          "price": 95.22,
           "changePercent": -0.12,
-          "marketCap": 0.65
+          "marketCap": 11.14
         },
         {
           "symbol": "LQD",
           "name": "LQD",
-          "price": 102.72,
-          "changePercent": -0.19,
-          "marketCap": 1.08
+          "price": 102.77,
+          "changePercent": -0.14,
+          "marketCap": 10.92
         },
         {
           "symbol": "HYG",
           "name": "HYG",
-          "price": 76.23,
-          "changePercent": -0.08,
-          "marketCap": 1.21
+          "price": 76.25,
+          "changePercent": -0.05,
+          "marketCap": 12.75
         }
       ]
     },
@@ -127,23 +127,23 @@
         {
           "symbol": "GLD",
           "name": "GLD",
-          "price": 327.54,
-          "changePercent": -0.45,
-          "marketCap": 1.12
+          "price": 324.53,
+          "changePercent": -1.36,
+          "marketCap": 6.27
         },
         {
           "symbol": "SLV",
           "name": "SLV",
-          "price": 37.87,
-          "changePercent": 0.4,
-          "marketCap": 3.94
+          "price": 37.11,
+          "changePercent": -1.62,
+          "marketCap": 14.6
         },
         {
           "symbol": "USO",
           "name": "USO",
-          "price": 135.18,
-          "changePercent": -0.23,
-          "marketCap": 0.45
+          "price": 133.03,
+          "changePercent": -1.82,
+          "marketCap": 1.62
         }
       ]
     },
@@ -153,23 +153,23 @@
         {
           "symbol": "EFA",
           "name": "EFA",
-          "price": 100.04,
-          "changePercent": -0.16,
-          "marketCap": 0.96
+          "price": 99.86,
+          "changePercent": -0.34,
+          "marketCap": 9.09
         },
         {
           "symbol": "EEM",
           "name": "EEM",
-          "price": 56.92,
-          "changePercent": 0.26,
-          "marketCap": 1.44
+          "price": 56.69,
+          "changePercent": -0.13,
+          "marketCap": 14.06
         },
         {
           "symbol": "FXI",
           "name": "FXI",
-          "price": 31.34,
-          "changePercent": -0.24,
-          "marketCap": 1.23
+          "price": 31.17,
+          "changePercent": -0.78,
+          "marketCap": 13.35
         }
       ]
     }
